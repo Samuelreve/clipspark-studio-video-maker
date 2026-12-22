@@ -1,7 +1,5 @@
 # ClipSpark Studio
 
-<!-- Maintainer note: Keep the Claude, ChatGPT, Muse, and Groq workflow descriptions current. -->
-
 **A free-to-try AI video-making platform built with open-source tools.** Make narrated animations with Claude, ChatGPT or Muse, turn podcasts and long recordings into captioned shorts, and capture Twitch and Kick highlights live. Create for YouTube Shorts, Instagram Reels, TikTok and faceless YouTube channels.
 
 Start with 30 free credits per account. No card is required. Film renders and other credit-based work use your available balance. Style Shop kits are separate purchases. [ClipSpark pricing](https://clipsparkstudio.com/pricing)
