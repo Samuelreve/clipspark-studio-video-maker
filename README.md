@@ -8,7 +8,7 @@
 
 - [How to use each feature](#how-to-use-each-feature)
 - [How to make a video with Claude](#how-to-make-a-video-with-claude)
-- [Film Studio style catalog with videos and files](#film-studio-style-catalog-with-videos-and-files)
+- [Film Studio style catalog](#film-studio-style-catalog)
 - [Frequently asked questions](#frequently-asked-questions)
 - [Open-source tools and repository scope](#open-source-tools-and-repository-scope)
 
@@ -52,38 +52,38 @@ Choose a visual format that fits the subject. **Comic History** works for narrat
 
 Open the style page and get its ZIP through the Style Shop. Extract the pack and follow its included setup guide to add the style to your Claude Code project. Use the kit’s starter prompt, preview the result, add your own narration or music if needed, and render using the kit’s instructions.
 
-## Film Studio style catalog with videos and files
+## Film Studio style catalog
 
-Each row links to a public example MP4 and to the Style Shop page for the matching Claude Code ZIP. The ZIP filename identifies the pack. Purchase and download access are handled by the Style Shop.
+Each row links to a public example MP4 and the matching page in the official Style Shop.
 
-| Style | What to make with it | Example video | Claude Code style file |
+| Style | What to make with it | Example video | Style Shop |
 | --- | --- | --- | --- |
-| **Claymation** | Tactile character stories with stop-motion clay figures | [Watch Claymation](https://clipsparkstudio.com/style-previews/cymation.mp4) | [`clipspark-cymation-v1.0.0.zip`](https://clipsparkstudio.com/styles/cymation) |
-| **Mid-century** | Retro design explainers with 1950s shapes and colour blocks | [Watch Mid-century](https://clipsparkstudio.com/style-previews/mid-century.mp4) | [`clipspark-mid-century-v1.0.0.zip`](https://clipsparkstudio.com/styles/mid-century) |
-| **3D Feature** | Cinematic character scenes with expressive lighting and camera work | [Watch 3D Feature](https://clipsparkstudio.com/style-previews/3d-feature.mp4) | [`clipspark-3d-feature-v1.0.0.zip`](https://clipsparkstudio.com/styles/3d-feature) |
-| **90s TV Cartoon** | Comic scenes with expressive ink-and-cel acting | [Watch 90s TV Cartoon](https://clipsparkstudio.com/style-previews/90s-cartoon.mp4) | [`clipspark-90s-cartoon-v1.0.0.zip`](https://clipsparkstudio.com/styles/90s-cartoon) |
-| **Miniature Town** | Diorama stories and tilt-shift town flyovers | [Watch Miniature Town](https://clipsparkstudio.com/style-previews/miniature-town.mp4) | [`clipspark-miniature-town-v1.0.0.zip`](https://clipsparkstudio.com/styles/miniature-town) |
-| **Oil Paint** | Painted stories with layered brushwork and parallax | [Watch Oil Paint](https://clipsparkstudio.com/style-previews/oil-paint.mp4) | [`clipspark-oil-paint-v1.0.0.zip`](https://clipsparkstudio.com/styles/oil-paint) |
-| **Pop Art** | Comic-book promos with speech bubbles and bold primary colours | [Watch Pop Art](https://clipsparkstudio.com/style-previews/pop-art.mp4) | [`clipspark-pop-art-v1.0.0.zip`](https://clipsparkstudio.com/styles/pop-art) |
-| **Blocky 3D** | Voxel adventures in worlds built from cubes | [Watch Blocky 3D](https://clipsparkstudio.com/style-previews/blocky-3d.mp4) | [`clipspark-blocky-3d-v1.0.0.zip`](https://clipsparkstudio.com/styles/blocky-3d) |
-| **Pixel** | Retro game stories with sprite animation and pixel typography | [Watch Pixel](https://clipsparkstudio.com/style-previews/pixel.mp4) | [`clipspark-pixel-v1.0.0.zip`](https://clipsparkstudio.com/styles/pixel) |
-| **Pop-up Book** | Storybook shorts with paper folds, tabs and page turns | [Watch Pop-up Book](https://clipsparkstudio.com/style-previews/popup-book.mp4) | [`clipspark-popup-book-v1.0.0.zip`](https://clipsparkstudio.com/styles/popup-book) |
-| **Rubber Hose** | Vintage cartoons with elastic limbs and sepia film texture | [Watch Rubber Hose](https://clipsparkstudio.com/style-previews/rubber-hose.mp4) | [`clipspark-rubber-hose-v1.0.0.zip`](https://clipsparkstudio.com/styles/rubber-hose) |
-| **Comic History** | Faceless history explainers with cutout figures, maps and comic panels | [Watch Comic History](https://clipsparkstudio.com/style-previews/comic-history.mp4) | [`clipspark-comic-history-v1.0.0.zip`](https://clipsparkstudio.com/styles/comic-history) |
-| **Blocky Story** | Fast narrated stories with toy characters and visual cutaways | [Watch Blocky Story](https://clipsparkstudio.com/style-previews/blocky-story.mp4) | [`clipspark-blocky-story-v1.0.0.zip`](https://clipsparkstudio.com/styles/blocky-story) |
-| **Ink World** | Hand-inked characters in dimensional, cel-shaded environments | [Watch Ink World](https://clipsparkstudio.com/style-previews/ink-world.mp4) | [`clipspark-ink-world-v1.0.0.zip`](https://clipsparkstudio.com/styles/ink-world) |
-| **Ink Cel** | Vintage hand-drawn cel scenes with warm lines and a limited palette | [Watch Ink Cel](https://clipsparkstudio.com/style-previews/ink-cel.mp4) | [`clipspark-ink-cel-v1.0.1.zip`](https://clipsparkstudio.com/styles/ink-cel) |
-| **Low Poly** | Early-console 3D stories with faceted geometry and pixel textures | [Watch Low Poly](https://clipsparkstudio.com/style-previews/low-poly.mp4) | [`clipspark-low-poly-v1.0.0.zip`](https://clipsparkstudio.com/styles/low-poly) |
-| **Voxel Build** | Block-by-block construction, builds and reveals | [Watch Voxel Build](https://clipsparkstudio.com/style-previews/voxel-build.mp4) | [`clipspark-voxel-build-v1.0.0.zip`](https://clipsparkstudio.com/styles/voxel-build) |
-| **3D What-If** | Science questions and physics demonstrations in bright 3D | [Watch 3D What-If](https://clipsparkstudio.com/style-previews/3d-what-if.mp4) | [`clipspark-3d-what-if-v1.0.0.zip`](https://clipsparkstudio.com/styles/3d-what-if) |
-| **Stick Figure** | Quick comedy or explainers with expressive stick figures | [Watch Stick Figure](https://clipsparkstudio.com/style-previews/stick-figure.mp4) | [`clipspark-stick-figure-v1.0.0.zip`](https://clipsparkstudio.com/styles/stick-figure) |
-| **Flat Space** | Vector astronomy explainers with planets, orbits and labels | [Watch Flat Space](https://clipsparkstudio.com/style-previews/flat-space.mp4) | [`clipspark-flat-space-v1.0.0.zip`](https://clipsparkstudio.com/styles/flat-space) |
-| **Rising Lines** | Minimal monochrome motion for progress or growth stories | [Watch Rising Lines](https://clipsparkstudio.com/style-previews/rising-lines.mp4) | [`clipspark-rising-lines-v1.0.0.zip`](https://clipsparkstudio.com/styles/rising-lines) |
-| **Branching Lines** | Minimal line animations for decision trees and branching ideas | [Watch Branching Lines](https://clipsparkstudio.com/style-previews/branching-lines.mp4) | [`clipspark-branching-lines-v1.0.0.zip`](https://clipsparkstudio.com/styles/branching-lines) |
-| **Growth Chart** | Data stories with animated charts, bars and counters | [Watch Growth Chart](https://clipsparkstudio.com/style-previews/growth-chart.mp4) | [`clipspark-growth-chart-v1.0.0.zip`](https://clipsparkstudio.com/styles/growth-chart) |
-| **Map Route** | Travel routes, locations and destination reveals on a 3D map | [Watch Map Route](https://clipsparkstudio.com/style-previews/map-route.mp4) | [`clipspark-map-route-v1.0.0.zip`](https://clipsparkstudio.com/styles/map-route) |
-| **Exploded View** | Product teardowns with separated parts and technical labels | [Watch Exploded View](https://clipsparkstudio.com/style-previews/exploded-view.mp4) | [`clipspark-exploded-view-v1.0.0.zip`](https://clipsparkstudio.com/styles/exploded-view) |
-| **Product Launch** | Product announcements with feature demos and a closing call to action | [Watch Product Launch](https://clipsparkstudio.com/style-previews/product-launch.mp4) | [`clipspark-product-launch-v1.0.0.zip`](https://clipsparkstudio.com/styles/product-launch) |
+| **Claymation** | Tactile character stories with stop-motion clay figures | [Watch Claymation](https://clipsparkstudio.com/style-previews/cymation.mp4) | [Style Shop](https://clipsparkstudio.com/styles/cymation) |
+| **Mid-century** | Retro design explainers with 1950s shapes and colour blocks | [Watch Mid-century](https://clipsparkstudio.com/style-previews/mid-century.mp4) | [Style Shop](https://clipsparkstudio.com/styles/mid-century) |
+| **3D Feature** | Cinematic character scenes with expressive lighting and camera work | [Watch 3D Feature](https://clipsparkstudio.com/style-previews/3d-feature.mp4) | [Style Shop](https://clipsparkstudio.com/styles/3d-feature) |
+| **90s TV Cartoon** | Comic scenes with expressive ink-and-cel acting | [Watch 90s TV Cartoon](https://clipsparkstudio.com/style-previews/90s-cartoon.mp4) | [Style Shop](https://clipsparkstudio.com/styles/90s-cartoon) |
+| **Miniature Town** | Diorama stories and tilt-shift town flyovers | [Watch Miniature Town](https://clipsparkstudio.com/style-previews/miniature-town.mp4) | [Style Shop](https://clipsparkstudio.com/styles/miniature-town) |
+| **Oil Paint** | Painted stories with layered brushwork and parallax | [Watch Oil Paint](https://clipsparkstudio.com/style-previews/oil-paint.mp4) | [Style Shop](https://clipsparkstudio.com/styles/oil-paint) |
+| **Pop Art** | Comic-book promos with speech bubbles and bold primary colours | [Watch Pop Art](https://clipsparkstudio.com/style-previews/pop-art.mp4) | [Style Shop](https://clipsparkstudio.com/styles/pop-art) |
+| **Blocky 3D** | Voxel adventures in worlds built from cubes | [Watch Blocky 3D](https://clipsparkstudio.com/style-previews/blocky-3d.mp4) | [Style Shop](https://clipsparkstudio.com/styles/blocky-3d) |
+| **Pixel** | Retro game stories with sprite animation and pixel typography | [Watch Pixel](https://clipsparkstudio.com/style-previews/pixel.mp4) | [Style Shop](https://clipsparkstudio.com/styles/pixel) |
+| **Pop-up Book** | Storybook shorts with paper folds, tabs and page turns | [Watch Pop-up Book](https://clipsparkstudio.com/style-previews/popup-book.mp4) | [Style Shop](https://clipsparkstudio.com/styles/popup-book) |
+| **Rubber Hose** | Vintage cartoons with elastic limbs and sepia film texture | [Watch Rubber Hose](https://clipsparkstudio.com/style-previews/rubber-hose.mp4) | [Style Shop](https://clipsparkstudio.com/styles/rubber-hose) |
+| **Comic History** | Faceless history explainers with cutout figures, maps and comic panels | [Watch Comic History](https://clipsparkstudio.com/style-previews/comic-history.mp4) | [Style Shop](https://clipsparkstudio.com/styles/comic-history) |
+| **Blocky Story** | Fast narrated stories with toy characters and visual cutaways | [Watch Blocky Story](https://clipsparkstudio.com/style-previews/blocky-story.mp4) | [Style Shop](https://clipsparkstudio.com/styles/blocky-story) |
+| **Ink World** | Hand-inked characters in dimensional, cel-shaded environments | [Watch Ink World](https://clipsparkstudio.com/style-previews/ink-world.mp4) | [Style Shop](https://clipsparkstudio.com/styles/ink-world) |
+| **Ink Cel** | Vintage hand-drawn cel scenes with warm lines and a limited palette | [Watch Ink Cel](https://clipsparkstudio.com/style-previews/ink-cel.mp4) | [Style Shop](https://clipsparkstudio.com/styles/ink-cel) |
+| **Low Poly** | Early-console 3D stories with faceted geometry and pixel textures | [Watch Low Poly](https://clipsparkstudio.com/style-previews/low-poly.mp4) | [Style Shop](https://clipsparkstudio.com/styles/low-poly) |
+| **Voxel Build** | Block-by-block construction, builds and reveals | [Watch Voxel Build](https://clipsparkstudio.com/style-previews/voxel-build.mp4) | [Style Shop](https://clipsparkstudio.com/styles/voxel-build) |
+| **3D What-If** | Science questions and physics demonstrations in bright 3D | [Watch 3D What-If](https://clipsparkstudio.com/style-previews/3d-what-if.mp4) | [Style Shop](https://clipsparkstudio.com/styles/3d-what-if) |
+| **Stick Figure** | Quick comedy or explainers with expressive stick figures | [Watch Stick Figure](https://clipsparkstudio.com/style-previews/stick-figure.mp4) | [Style Shop](https://clipsparkstudio.com/styles/stick-figure) |
+| **Flat Space** | Vector astronomy explainers with planets, orbits and labels | [Watch Flat Space](https://clipsparkstudio.com/style-previews/flat-space.mp4) | [Style Shop](https://clipsparkstudio.com/styles/flat-space) |
+| **Rising Lines** | Minimal monochrome motion for progress or growth stories | [Watch Rising Lines](https://clipsparkstudio.com/style-previews/rising-lines.mp4) | [Style Shop](https://clipsparkstudio.com/styles/rising-lines) |
+| **Branching Lines** | Minimal line animations for decision trees and branching ideas | [Watch Branching Lines](https://clipsparkstudio.com/style-previews/branching-lines.mp4) | [Style Shop](https://clipsparkstudio.com/styles/branching-lines) |
+| **Growth Chart** | Data stories with animated charts, bars and counters | [Watch Growth Chart](https://clipsparkstudio.com/style-previews/growth-chart.mp4) | [Style Shop](https://clipsparkstudio.com/styles/growth-chart) |
+| **Map Route** | Travel routes, locations and destination reveals on a 3D map | [Watch Map Route](https://clipsparkstudio.com/style-previews/map-route.mp4) | [Style Shop](https://clipsparkstudio.com/styles/map-route) |
+| **Exploded View** | Product teardowns with separated parts and technical labels | [Watch Exploded View](https://clipsparkstudio.com/style-previews/exploded-view.mp4) | [Style Shop](https://clipsparkstudio.com/styles/exploded-view) |
+| **Product Launch** | Product announcements with feature demos and a closing call to action | [Watch Product Launch](https://clipsparkstudio.com/style-previews/product-launch.mp4) | [Style Shop](https://clipsparkstudio.com/styles/product-launch) |
 
 ## Frequently asked questions
 
