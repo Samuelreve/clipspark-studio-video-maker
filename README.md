@@ -1,13 +1,16 @@
-# ClipSpark Studio | AI Video Clipper, Podcast Clips & Claude Video Maker
+# ClipSpark Studio
 
-**ClipSpark Studio turns long recordings into captioned shorts, captures Twitch and Kick highlights live, and makes narrated animated videos from ideas or scripts.** Use it for YouTube Shorts, Instagram Reels, TikTok, faceless YouTube videos, podcast promotion, and gaming highlights.
+**A free-to-try AI video-making platform built with open-source tools.** Make narrated animations with Claude, ChatGPT or Muse, turn podcasts and long recordings into captioned shorts, and capture Twitch and Kick highlights live. Create for YouTube Shorts, Instagram Reels, TikTok and faceless YouTube channels.
+
+Start with 30 free credits per account. No card is required. Film renders and other credit-based work use your available balance. Style Shop kits are separate purchases. [ClipSpark pricing](https://clipsparkstudio.com/pricing)
 
 [Open ClipSpark Studio](https://clipsparkstudio.com/) · [Browse all features](https://clipsparkstudio.com/features) · [Watch animation styles](https://clipsparkstudio.com/styles)
 
 ## Contents
 
 - [How to use each feature](#how-to-use-each-feature)
-- [How to make a video with Claude](#how-to-make-a-video-with-claude)
+- [How to make a video with Claude, ChatGPT or Muse](#how-to-make-a-video-with-claude-chatgpt-or-muse)
+- [ClipSpark vs. Higgsfield, OpenArt and HyperFrames](#clipspark-vs-higgsfield-openart-and-hyperframes)
 - [Film Studio style catalog](#film-studio-style-catalog)
 - [Frequently asked questions](#frequently-asked-questions)
 - [Open-source tools and repository scope](#open-source-tools-and-repository-scope)
@@ -33,7 +36,15 @@
 
 For destination-specific walkthroughs, see the [YouTube Shorts Maker](https://clipsparkstudio.com/tools/youtube-shorts-maker), [Instagram Reels Maker](https://clipsparkstudio.com/tools/instagram-reels-maker), and [TikTok Clip Maker](https://clipsparkstudio.com/tools/tiktok-clip-maker).
 
-## How to make a video with Claude
+## How to make a video with Claude, ChatGPT or Muse
+
+Start with a clear brief: one audience, one idea and a format. Use 9:16 for a Short or 16:9 for a widescreen video. Choose a style below and name it in your prompt.
+
+| AI assistant | How to make the video |
+| --- | --- |
+| **Claude or Claude Code** | Connect Claude to Film Studio. Ask it to develop the script, storyboard and scenes in the selected style. Review the Film Studio preview and render the MP4. [Connect Claude](https://clipsparkstudio.com/guides/how-to-create-styled-videos-with-claude-code) |
+| **ChatGPT** | Open **AI Render**, pick a style and copy its **AI prompt** into ChatGPT with your subject, duration and aspect ratio. Load the generated project in AI Render, check the timeline and export the MP4. [Open AI Render](https://clipsparkstudio.com/ai-render) |
+| **Muse** | Copy the style prompt from **AI Render** into Muse. Develop the story and scene order there, then bring the generated project into AI Render. Preview the scenes and export in your browser. [Open AI Render](https://clipsparkstudio.com/ai-render) |
 
 ### Create a narrated animation in Film Studio
 
@@ -51,6 +62,17 @@ Choose a visual format that fits the subject. **Comic History** works for narrat
 ### Use a Claude Code style kit locally
 
 Open the style page and get its ZIP through the Style Shop. Extract the pack and follow its included setup guide to add the style to your Claude Code project. Use the kit’s starter prompt, preview the result, add your own narration or music if needed, and render using the kit’s instructions.
+
+## ClipSpark vs. Higgsfield, OpenArt and HyperFrames
+
+ClipSpark Studio is a good fit for creators who want a styled narration workflow and a place to clip, caption and publish recordings. Choose based on what you need to make.
+
+| Platform | Choose it for |
+| --- | --- |
+| **ClipSpark Studio** | Making narrated animations in 26 styles, turning podcasts into captioned clips, and capturing live highlights in the same workspace. [ClipSpark features](https://clipsparkstudio.com/features) |
+| **Higgsfield** | Generating cinematic shots with camera, lens and motion controls. [Higgsfield video tools](https://higgsfield.ai/ai-video) |
+| **OpenArt** | Generating motion from images or keyframes and experimenting with different video models. [OpenArt video tools](https://openart.ai/suite/animate-video) |
+| **HyperFrames** | Building and editing HTML-based video projects with an open-source renderer. ClipSpark uses HyperFrames in its AI Render workflow. [HyperFrames](https://github.com/heygen-com/hyperframes) |
 
 ## Film Studio style catalog
 
@@ -107,12 +129,16 @@ Yes. With the ClipSpark connector, Claude can create the storyboard and scenes f
 
 Use the Publish calendar to schedule clips to YouTube, Instagram or Facebook. Download the MP4 to post manually on TikTok or elsewhere.
 
-### Is ClipSpark Studio open source?
+### Can I make videos with ClipSpark for free?
 
-This public GitHub repository contains a single README. ClipSpark Studio is a hosted product. The official Style Shop provides downloadable Claude Code kits under the applicable kit terms.
+ClipSpark offers 30 free credits per account without a card. Check your credit estimate before submitting a project. [ClipSpark pricing](https://clipsparkstudio.com/pricing)
+
+### What is open source in the ClipSpark video workflow?
+
+ClipSpark Studio uses open-source components including HyperFrames, whisper.cpp and Mediabunny. This public repository contains product documentation. The official Style Shop provides downloadable Claude Code kits under the applicable kit terms.
 
 ## Open-source tools and repository scope
 
-ClipSpark Studio’s workflows use open-source tools such as whisper.cpp for transcription and Mediabunny for media processing. Each dependency has its own license. [whisper.cpp](https://github.com/ggml-org/whisper.cpp) · [Mediabunny](https://github.com/Vanilagy/mediabunny)
+ClipSpark Studio uses HyperFrames for HTML-based video projects, whisper.cpp for transcription and Mediabunny for media processing. Each dependency has its own license. [HyperFrames](https://github.com/heygen-com/hyperframes) · [whisper.cpp](https://github.com/ggml-org/whisper.cpp) · [Mediabunny](https://github.com/Vanilagy/mediabunny)
 
 For the full product reference, visit the public guides and machine-readable product summary. [ClipSpark guides](https://clipsparkstudio.com/guides) · [ClipSpark product summary](https://clipsparkstudio.com/llms.txt) · [Support](https://clipsparkstudio.com/support)
